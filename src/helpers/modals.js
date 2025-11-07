@@ -8,7 +8,7 @@ const buttons = {
     closeButtons: document.querySelectorAll('[data-modal-close]')
 }
 
-const modals = {
+export const modals = {
     createInvoiceModal: document.getElementById('create-invoice-modal'),
     showInvoiceModal: document.getElementById('show-invoice-modal'),
     pasteInvoiceModal: document.getElementById('paste-invoice-modal'),
@@ -29,11 +29,11 @@ const fields = {
     memoDetails: document.getElementById('memo-details')
 }
 
-const openModal = (modal) => {
+export const openModal = (modal) => {
     modal.classList.remove('hidden');
 }
 
-const closeModal = (modal) => {
+export const closeModal = (modal) => {
     modal.classList.add('hidden');
 }
 
@@ -52,11 +52,6 @@ const resetFields = () => {
 
 buttons.receiveButton.addEventListener('click', () => {
     openModal(modals.createInvoiceModal);
-})
-
-buttons.generateInvoice.addEventListener('click', () => {
-    openModal(modals.showInvoiceModal)
-    closeModal(modals.createInvoiceModal)
 })
 
 buttons.sendButton.addEventListener('click', () => {
